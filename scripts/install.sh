@@ -1,10 +1,10 @@
 #!/bin/bash
 set -ev
 
-npm install
+pnpm install
 
 if [ "${TRAVIS_TAG}" ]; then
     pushd example
-    npm install
+    pnpm install
     popd
 fi
